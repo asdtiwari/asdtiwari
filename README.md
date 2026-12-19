@@ -26,12 +26,12 @@ I am a Computer Science graduate from Medicaps University, Indore (9.26 CGPA), c
 
 ## Projects
 
-**[AuthAPI](https://github.com) — Passwordless Authentication System**  
+**[AuthAPI](https://github.com/asdtiwari/auth-api) — Passwordless Authentication System**  
 *Java, Spring Boot, MySQL, Flutter Security*  
 - Built a backend service for device-binding authentication without passwords, mitigating brute-force and dictionary attacks.
 - Handled network failure edge cases to prevent indefinite waiting states during login.
 
-**[DIAS](https://github.com) — BLE Smart Attendance System**  
+**[DIAS](https://github.com/asdtiwari/dias) — BLE Smart Attendance System**  
 *Spring Boot, Flutter, BLE Architecture*  
 - Built a Bluetooth Low Energy (BLE) attendance system with backend device verification.
 - Reduced spoofing attempts by 35% and improved attendance efficiency by 80%.
@@ -53,8 +53,8 @@ I am a Computer Science graduate from Medicaps University, Indore (9.26 CGPA), c
 - **TCS Digital:** Received a Digital Role offer through the TCS National Qualifier Test.
 - **Certification:** Programming in Java (NPTEL, IIT Kharagpur) — Top 1% Elite + Gold.
 - **Coding Profiles:**
-  - [LeetCode](https://leetcode.com): 938 problems solved (603 Easy, 317 Medium, 18 Hard) | Top 45K rank
-  - [HackerRank](https://hackerrank.com): 5⭐ SQL, 4⭐ C, Problem Solving
+  - [LeetCode](https://leetcode.com/u/asdtiwari/): 938 problems solved (603 Easy, 317 Medium, 18 Hard) | Top 45K rank
+  - [HackerRank](https://hackerrank.com/profile/asdtiwari): 5⭐ SQL, 4⭐ C, Problem Solving
 - **Education:**
   - BTech in Computer Science, Medicaps University (2022–2026) — 9.26 CGPA
   - 12th PCM, New Pithampur Public Higher Secondary School (2022) — 88.00%
@@ -63,34 +63,21 @@ I am a Computer Science graduate from Medicaps University, Indore (9.26 CGPA), c
 
 ---
 
-## Study Notes
-
-Handwritten revision notes from my portfolio:
-- [Java Quick Revision](https://google.com)
-- [SQL Mastery](https://google.com)
-- [Frontend Foundation](https://google.com)
-
----
-
-## GitHub Stats
+## 📊 GitHub Stats  
 
 <p align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=asdtiwari&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://vercel.app" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://vercel.app" alt="Contribution Graph" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=asdtiwari&layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
 ## Contact
-
-- **Portfolio:** [asdtiwari.github.io](https://github.io)
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-- **GitHub:** [https://github.com](https://github.com)
-- **Email:** asdtiwari76@gmail.com
+*Whether you have a question, or are looking to hire a dedicated engineer, I am always open.*
+- 🌐 Portfolio: https://asdtiwari.github.io  
+- 💼 LinkedIn: https://linkedin.com/in/asdtiwari  
+- 📧 Email: babitiwari9@hotmail.com  
+- 💻 GitHub: https://github.com/asdtiwari  
